@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="ml">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>International Day of Persons with Disabilities – EVHSS Neduvathoor</title>
+<style>
+:root{--bg:#f4f8fb;--card:#fff;--ink:#17324d;--mute:#5b7389;--pri:#1f6feb;--ok:#1a9d5b;--bad:#d9453d;--line:#d6e2ec}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Noto Sans Malayalam","Rachana","Nirmala UI",system-ui,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+.wrap{max-width:760px;margin:0 auto;padding:16px}
+header{background:linear-gradient(135deg,#1f6feb,#12a594);color:#fff;border-radius:16px;padding:18px;text-align:center}
+header h1{margin:0;font-size:1.35rem}header p{margin:4px 0 0;opacity:.95;font-size:.95rem}
+.bar{display:flex;gap:8px;justify-content:space-between;align-items:center;margin:12px 0;flex-wrap:wrap}
+.lang button{border:1px solid var(--line);background:#fff;padding:6px 12px;border-radius:20px;cursor:pointer;font:inherit}
+.lang button.on{background:var(--pri);color:#fff;border-color:var(--pri)}
+.score{font-weight:700}
+.prog{display:flex;gap:6px;margin-bottom:12px}
+.prog div{flex:1;height:8px;border-radius:5px;background:var(--line)}
+.prog .done{background:var(--ok)}.prog .cur{background:var(--pri)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;box-shadow:0 2px 8px #0001}
+h2{margin:0 0 4px;font-size:1.15rem}
+.sub{color:var(--mute);margin-bottom:12px;font-size:.92rem}
+.q{font-size:1.1rem;font-weight:600;margin:10px 0}
+.opt{display:block;width:100%;text-align:left;margin:8px 0;padding:12px;border:2px solid var(--line);background:#fff;border-radius:12px;cursor:pointer;font:inherit;color:inherit}
+.opt:hover:not(:disabled){border-color:var(--pri)}
+.opt.right{border-color:var(--ok);background:#e7f7ee}.opt.wrong{border-color:var(--bad);background:#fdecea}
+.opt:disabled{cursor:default}
+.ml{display:block}.en{display:block;color:var(--mute);font-size:.92em}
+body.only-ml .en{display:none}body.only-en .ml{display:none}
+body.only-en .en{color:inherit;font-size:1em}
+.btn{background:var(--pri);color:#fff;border:0;padding:11px 20px;border-radius:12px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+.btn.alt{background:#fff;color:var(--pri);border:2px solid var(--pri)}
+.fb{margin-top:10px;padding:10px 12px;border-radius:10px;background:#eef5ff}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.m{padding:10px;border:2px solid var(--line);border-radius:12px;cursor:pointer;background:#fff;font:inherit;text-align:left;color:inherit;margin-bottom:8px;width:100%}
+.m.sel{border-color:var(--pri);background:#eaf2ff}.m.ok{border-color:var(--ok);background:#e7f7ee;cursor:default}
+.m.shake{animation:sh .3s;border-color:var(--bad)}
+@keyframes sh{25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.pl{display:flex;gap:10px;align-items:flex-start;padding:10px;border:2px solid var(--line);border-radius:12px;margin:8px 0;cursor:pointer}
+.pl input{margin-top:6px;transform:scale(1.3)}
+.pl.on{border-color:var(--ok);background:#e7f7ee}
+input[type=text]{width:100%;padding:11px;border:2px solid var(--line);border-radius:12px;font:inherit;margin-top:6px}
+.cert{border:6px double #1f6feb;padding:24px;text-align:center;background:#fff;border-radius:6px}
+.cert h3{margin:0 0 6px;font-size:1.4rem;color:#1f6feb}
+.cert .nm{font-size:1.6rem;font-weight:700;margin:10px 0;border-bottom:2px solid var(--ink);display:inline-block;padding:0 16px}
+.stars{font-size:2rem}
+.center{text-align:center}
+button,.pl,.m{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.opt,.m,.btn,.lang button{min-height:44px}
+input[type=text]{font-size:16px}
+.wrap{padding-left:max(16px,env(safe-area-inset-left));padding-right:max(16px,env(safe-area-inset-right));padding-bottom:max(16px,env(safe-area-inset-bottom))}
+@media(max-width:600px){
+ .wrap{padding:10px}
+ header{padding:12px;border-radius:12px}
+ header h1{font-size:1.02rem}header p{font-size:.82rem}
+ .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:6px 0;margin:8px 0 6px;gap:6px}
+ .lang{display:flex;gap:4px;flex:1 1 100%}
+ .lang button{flex:1;padding:6px 4px;font-size:.8rem;border-radius:14px}
+ #mus{font-size:.85rem}
+ .card{padding:14px;border-radius:12px}
+ h2{font-size:1.02rem}
+ .q{font-size:1rem}
+ .opt{padding:12px 10px;font-size:.95rem}
+ .btn{width:100%;padding:13px}
+ .cols{gap:6px}
+ .m{padding:8px;font-size:.82rem;margin-bottom:6px}
+ .pl{padding:10px 8px;font-size:.92rem}
+ .cert{padding:14px 10px}.cert h3{font-size:1.1rem}.cert .nm{font-size:1.25rem;padding:0 8px;word-break:break-word}
+ .stars{font-size:1.6rem}
+}
+@media print{body{background:#fff}header,.bar,.prog,.noprint{display:none!important}.card{border:0;box-shadow:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+ <h1>അന്താരാഷ്ട്ര ഭിന്നശേഷി ദിനം · International Day of Persons with Disabilities</h1>
+ <p>അഞ്ച് റൗണ്ട് ഗെയിം · Five-Round Game · 3 December</p>
+ <p>ഇ.വി.എച്ച്.എസ്.എസ്. നെടുവത്തൂർ · EVHSS Neduvathoor</p>
+</header>
+<div class="bar">
+ <div class="lang">
+  <button data-l="both" class="on">മലയാളം + English</button>
+  <button data-l="only-ml">മലയാളം</button>
+  <button data-l="only-en">English</button>
+ </div>
+ <button class="m" id="mus" onclick="toggleMusic()" style="width:auto;margin:0;padding:6px 12px;border-radius:20px" title="Music">🔇 OFF</button>
+ <div class="score">⭐ <span id="sc">0</span> / <span id="mx">0</span></div>
+</div>
+<div class="prog" id="prog"></div>
+<div class="card" id="main"></div>
+</div>
+
+<script>
+const $=s=>document.querySelector(s);
+const T=(m,e)=>`<span class="ml">${m}</span><span class="en">${e}</span>`;
+let round=0,score=0,max=0;
+
+/* ---------- DATA ---------- */
+const R1=[
+{q:["അന്താരാഷ്ട്ര ഭിന്നശേഷി ദിനം ഏത് ദിവസമാണ്?","On which date is International Day of Persons with Disabilities observed?"],
+ o:[["ഡിസംബർ 3","3 December"],["നവംബർ 14","14 November"],["ജനുവരി 26","26 January"],["ഒക്ടോബർ 2","2 October"]],a:0,
+ x:["എല്ലാ വർഷവും ഡിസംബർ 3-ന് ഈ ദിനം ആചരിക്കുന്നു.","It is observed every year on 3 December."]},
+{q:["ബ്രെയിൽ ലിപി ആർക്കു വേണ്ടിയുള്ളതാണ്?","Braille is a reading system for whom?"],
+ o:[["കാഴ്ച പരിമിതർ","Persons with visual impairment"],["കേൾവി പരിമിതർ","Persons with hearing impairment"],["ചലന പരിമിതർ","Persons with mobility impairment"],["ആർക്കുമല്ല","Nobody"]],a:0,
+ x:["സ്പർശനത്തിലൂടെ വായിക്കുന്ന ലിപിയാണ് ബ്രെയിൽ.","Braille is read through touch."]},
+{q:["ബ്രെയിൽ ലിപി രൂപപ്പെടുത്തിയത് ആര്?","Who developed Braille?"],
+ o:[["ലൂയി ബ്രെയിൽ","Louis Braille"],["ഗ്രഹാം ബെൽ","Graham Bell"],["ഹെലൻ കെല്ലർ","Helen Keller"],["തോമസ് എഡിസൺ","Thomas Edison"]],a:0,
+ x:["ഫ്രാൻസുകാരനായ ലൂയി ബ്രെയിൽ ആണ് ഈ ലിപി രൂപപ്പെടുത്തിയത്.","Louis Braille of France developed this script."]},
+{q:["ബ്രെയിലിലെ ഒരു സെല്ലിൽ എത്ര കുത്തുകൾ (ഡോട്ടുകൾ) ഉണ്ട്?","How many dots are there in one Braille cell?"],
+ o:[["4","4"],["6","6"],["8","8"],["10","10"]],a:1,
+ x:["ഒരു ബ്രെയിൽ സെല്ലിൽ ആറ് കുത്തുകളാണ് ഉള്ളത്.","A Braille cell has six dots."]},
+{q:["ഇന്ത്യയിൽ ഭിന്നശേഷിക്കാരുടെ അവകാശ നിയമം (RPwD Act) പാസാക്കിയത് ഏത് വർഷം?","In which year was India's Rights of Persons with Disabilities (RPwD) Act passed?"],
+ o:[["1995","1995"],["2006","2006"],["2016","2016"],["2020","2020"]],a:2,
+ x:["ഭിന്നശേഷിക്കാരുടെ അവകാശ നിയമം 2016-ൽ പാസാക്കി.","The RPwD Act was passed in 2016."]}
+];
+const R2=[
+{q:["ഭിന്നശേഷിക്കാർക്കും മറ്റുള്ളവരെപ്പോലെ തുല്യ അവകാശങ്ങളുണ്ട്.","Persons with disabilities have equal rights, just like everyone else."],a:0,
+ x:["ശരി. തുല്യതയും അന്തസ്സും എല്ലാവരുടെയും അവകാശമാണ്.","True. Equality and dignity are everyone's right."]},
+{q:["ഒരാൾക്ക് സ്വയം സംസാരിക്കാൻ അവസരം നൽകാതെ നമ്മൾ അവർക്കുവേണ്ടി തീരുമാനിക്കണം.","We should decide for a person without letting them speak for themselves."],a:1,
+ x:["തെറ്റ്. അവരുടെ അഭിപ്രായം കേൾക്കുകയും മാനിക്കുകയും വേണം.","False. Their opinion must be heard and respected."]},
+{q:["റാമ്പും ലിഫ്റ്റും കെട്ടിടങ്ങളെ എല്ലാവർക്കും പ്രവേശനക്ഷമമാക്കുന്നു.","Ramps and lifts make buildings accessible to everyone."],a:0,
+ x:["ശരി. ഇതിനെ ‘ആക്സസിബിലിറ്റി’ എന്നു പറയുന്നു.","True. This is called accessibility."]},
+{q:["ഒരാളുടെ ഭിന്നശേഷിയെ കളിയാക്കുന്നത് വെറും തമാശയാണ്.","Making fun of someone's disability is just a joke."],a:1,
+ x:["തെറ്റ്. കളിയാക്കൽ വേദനിപ്പിക്കുന്നു; ബഹുമാനമാണ് വേണ്ടത്.","False. Mocking hurts; respect is what is needed."]},
+{q:["എല്ലാ ഭിന്നശേഷികളും പുറമേ കണ്ടാൽ അറിയാൻ കഴിയും.","Every disability can be seen from the outside."],a:1,
+ x:["തെറ്റ്. പല ഭിന്നശേഷികളും പുറമേ കാണാനാവില്ല. അതിനാൽ ആരെയും വിലയിരുത്തരുത്.","False. Many disabilities are invisible, so never judge anyone."]}
+];
+const R3=[
+["വെള്ള വടി","White cane","കാഴ്ചയില്ലാത്തവർക്ക് സുരക്ഷിതമായി നടക്കാൻ","To walk safely without sight"],
+["ശ്രവണ സഹായി","Hearing aid","ശബ്ദം കൂടുതൽ വ്യക്തമായി കേൾക്കാൻ","To hear sounds more clearly"],
+["വീൽചെയർ റാമ്പ്","Wheelchair ramp","വീൽചെയർ ഉപയോഗിക്കുന്നവർക്ക് കയറാൻ","For wheelchair users to enter"],
+["ആംഗ്യഭാഷ","Sign language","കേൾവിയില്ലാത്തവരുമായി ആശയവിനിമയം നടത്താൻ","To communicate with deaf persons"],
+["ബ്രെയിൽ ലിപി","Braille","തൊട്ടുകൊണ്ട് വായിക്കാൻ","To read by touch"]
+];
+const R4=[
+{q:["നിങ്ങളുടെ സഹപാഠി വീൽചെയർ ഉപയോഗിക്കുന്നു. ക്ലാസ് മുകൾനിലയിലാണ്, റാമ്പ് ഇല്ല. എന്തു ചെയ്യും?","Your classmate uses a wheelchair. The class is upstairs and there is no ramp. What will you do?"],
+ o:[["താഴെ ഇരുന്നോളൂ എന്നു പറയും","Tell them to stay downstairs"],["അധ്യാപകരോട് പറഞ്ഞ് ക്ലാസ് താഴത്തെ നിലയിലേക്ക് മാറ്റാനോ സൗകര്യമൊരുക്കാനോ ശ്രമിക്കും","Tell the teacher and ask to shift the class or arrange access"],["വരേണ്ടതില്ലെന്നു പറയും","Tell them not to come"]],a:1,
+ x:["എല്ലാവർക്കും പഠിക്കാൻ തുല്യ അവസരം ഉറപ്പാക്കണം.","Everyone must get an equal chance to learn."]},
+{q:["കേൾവിയില്ലാത്ത ഒരു കുട്ടി നിങ്ങളോട് സംസാരിക്കാൻ ശ്രമിക്കുന്നു. എന്തു ചെയ്യും?","A deaf student is trying to talk to you. What will you do?"],
+ o:[["അവഗണിക്കും","Ignore them"],["മുഖത്തു നോക്കി, ആംഗ്യങ്ങളും എഴുത്തും ഉപയോഗിച്ച് ആശയവിനിമയം നടത്തും","Face them and use gestures or writing to communicate"],["ഉറക്കെ ആക്രോശിക്കും","Shout loudly"]],a:1,
+ x:["ക്ഷമയോടെ മറ്റു മാർഗങ്ങൾ ഉപയോഗിക്കുക.","Be patient and use other ways to communicate."]},
+{q:["കാഴ്ചയില്ലാത്ത ഒരാൾ റോഡ് മുറിച്ചുകടക്കാൻ നിൽക്കുന്നു. എന്തു ചെയ്യും?","A blind person is waiting to cross the road. What will you do?"],
+ o:[["പെട്ടെന്ന് കൈയിൽ പിടിച്ചു വലിക്കും","Suddenly pull them by the hand"],["“സഹായിക്കട്ടെ?” എന്നു ചോദിച്ച്, അവർ പറയുന്നതുപോലെ സഹായിക്കും","Ask “May I help?” and then help as they wish"],["കണ്ടില്ലെന്നു നടിച്ച് പോകും","Pretend not to notice and walk away"]],a:1,
+ x:["സഹായിക്കും മുമ്പ് സമ്മതം ചോദിക്കുക.","Always ask before helping."]},
+{q:["ഒരു സുഹൃത്ത് സംസാരിക്കുമ്പോൾ വാക്കുകൾ ആവർത്തിക്കുന്നു (വിക്കുന്നു). എന്തു ചെയ്യും?","A friend stammers while speaking. What will you do?"],
+ o:[["ചിരിക്കും","Laugh"],["വാക്യം പൂർത്തിയാക്കി കൊടുക്കും","Finish their sentences"],["ക്ഷമയോടെ കാത്തിരുന്ന് കേൾക്കും","Wait patiently and listen"]],a:2,
+ x:["ധൃതി കൂട്ടാതെ കേൾക്കുന്നത് ആത്മവിശ്വാസം നൽകുന്നു.","Listening without rushing builds confidence."]}
+];
+const R5=[
+["ആരെയും കളിയാക്കുകയോ പരിഹസിക്കുകയോ ചെയ്യില്ല.","I will never tease or mock anyone."],
+["എല്ലാ സഹപാഠികളെയും കളിയിലും പഠനത്തിലും ഉൾപ്പെടുത്തും.","I will include all classmates in play and study."],
+["സഹായിക്കും മുമ്പ് ‘സഹായിക്കട്ടെ?’ എന്നു ചോദിക്കും.","I will ask “May I help?” before helping."],
+["ക്ഷമയോടെ കേൾക്കുകയും സംസാരിക്കുകയും ചെയ്യും.","I will listen and speak patiently."],
+["സ്കൂളിലും നാട്ടിലും തടസ്സങ്ങൾ കണ്ടാൽ അധ്യാപകരെ അറിയിക്കും.","I will report barriers at school or in my area to teachers."],
+["ഭിന്നശേഷിക്കാരുടെ കഴിവുകളെ ബഹുമാനിക്കും.","I will respect the abilities of persons with disabilities."]
+];
+const MAXPTS=R1.length+R2.length+R3.length+R4.length;
+
+/* ---------- BACKGROUND MUSIC (generated, no files needed) ---------- */
+let ac=null,master=null,musicTimer=null,musicOn=false,userMuted=false,beat=0;
+const SC=[261.63,293.66,329.63,392,440,523.25];
+const BARS=[[0,2,4,2,3,2,1,2],[3,4,5,4,3,2,1,0],[2,3,4,3,2,1,2,4],[4,3,2,1,0,1,2,0]];
+const CH=[[130.81,164.81,196],[174.61,220,261.63],[196,246.94,293.66],[220,261.63,329.63]];
+function tone(f,t,d,type,v){const o=ac.createOscillator(),g=ac.createGain();o.type=type;o.frequency.value=f;
+ g.gain.setValueAtTime(0.0001,t);g.gain.linearRampToValueAtTime(v,t+.06);g.gain.exponentialRampToValueAtTime(.0001,t+d);
+ o.connect(g);g.connect(master);o.start(t);o.stop(t+d+.05)}
+function tick(){
+ const t=ac.currentTime+.05,bar=Math.floor(beat/8)%4,s=beat%8;
+ if(s===0)CH[bar].forEach(f=>tone(f,t,4,'sine',.10));
+ tone(SC[BARS[bar][s]],t,.9,'triangle',.16);
+ beat++;
+}
+function playMusic(){
+ try{
+  if(!ac){ac=new (window.AudioContext||window.webkitAudioContext)();master=ac.createGain();master.gain.value=.5;master.connect(ac.destination)}
+  if(ac.state==='suspended')ac.resume();
+  if(!musicTimer)musicTimer=setInterval(tick,550);
+  musicOn=true;
+ }catch(e){musicOn=false}
+ $('#mus').textContent=musicOn?'🎵 ON':'🔇 OFF';
+}
+function stopMusic(){clearInterval(musicTimer);musicTimer=null;musicOn=false;$('#mus').textContent='🔇 OFF'}
+function toggleMusic(){if(musicOn){userMuted=true;stopMusic()}else{userMuted=false;playMusic()}}
+
+/* ---------- ENGINE ---------- */
+function setProg(){$('#prog').innerHTML=[0,1,2,3,4].map(i=>`<div class="${i<round?'done':i==round?'cur':''}"></div>`).join('');$('#sc').textContent=score;$('#mx').textContent=max}
+function hdr(n,m,e,sm,se){return `<h2>${T('റൗണ്ട് '+n+': '+m,'Round '+n+': '+e)}</h2><div class="sub">${T(sm,se)}</div>`}
+
+function start(){round=0;score=0;max=0;intro()}
+function intro(){
+ setProg();
+ $('#main').innerHTML=`<div class="center"><div style="font-size:3rem">🌍🤝</div>
+ <h2>${T('സ്വാഗതം!','Welcome!')}</h2>
+ <p>${T('ഡിസംബർ 3 – അന്താരാഷ്ട്ര ഭിന്നശേഷി ദിനം. അഞ്ച് റൗണ്ടുകൾ കളിച്ച് അറിവും സഹാനുഭൂതിയും വളർത്താം.','3 December is International Day of Persons with Disabilities. Play five rounds to grow in knowledge and empathy.')}</p>
+ <p>${T('1 ക്വിസ് · 2 ശരിയോ തെറ്റോ · 3 ജോടി ചേർക്കുക · 4 നിങ്ങൾ എന്തു ചെയ്യും? · 5 പ്രതിജ്ഞ','1 Quiz · 2 True or False · 3 Match the Pairs · 4 What Would You Do? · 5 Pledge')}</p>
+ <button class="btn" onclick="if(!musicOn&&!userMuted)playMusic();mcq(R1,1,0)">${T('തുടങ്ങാം ▶','Start ▶')}</button></div>`;
+}
+
+/* generic multiple choice. mode: R1/R4 options, R2 true/false */
+function mcq(list,rn,i){
+ setProg();
+ const it=list[i],tf=!it.o;
+ const opts=tf?[["ശരി","True"],["തെറ്റ്","False"]]:it.o;
+ const titles={1:["ക്വിസ്","Quiz","ശരിയായ ഉത്തരം തിരഞ്ഞെടുക്കുക.","Choose the correct answer."],
+  2:["ശരിയോ തെറ്റോ","True or False","പ്രസ്താവന ശരിയോ തെറ്റോ?","Is the statement true or false?"],
+  4:["നിങ്ങൾ എന്തു ചെയ്യും?","What Would You Do?","ഏറ്റവും നല്ല പ്രവൃത്തി തിരഞ്ഞെടുക്കുക.","Pick the most inclusive action."]}[rn];
+ $('#main').innerHTML=hdr(rn,titles[0],titles[1],titles[2],titles[3])+
+  `<div class="sub">${i+1} / ${list.length}</div><div class="q">${T(...it.q)}</div>`+
+  opts.map((o,k)=>`<button class="opt" data-k="${k}">${T(...o)}</button>`).join('')+
+  `<div id="fb"></div>`;
+ document.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{
+  const k=+b.dataset.k;max++;
+  document.querySelectorAll('.opt').forEach(x=>x.disabled=true);
+  const good=k===it.a;if(good)score++;
+  b.classList.add(good?'right':'wrong');
+  document.querySelector(`.opt[data-k="${it.a}"]`).classList.add('right');
+  const last=i===list.length-1;
+  $('#fb').innerHTML=`<div class="fb"><b>${good?T('ശരി! 🎉','Correct! 🎉'):T('ഇത്തവണ ശരിയായില്ല 🙂','Not this time 🙂')}</b>${T(...it.x)}</div>
+   <button class="btn" id="nx">${last?T('റൗണ്ട് പൂർത്തിയായി ▶','Finish round ▶'):T('അടുത്തത് ▶','Next ▶')}</button>`;
+  setProg();
+  $('#nx').onclick=()=>{ if(!last) mcq(list,rn,i+1); else {round=rn; next(rn)} };
+ });
+}
+function next(rn){ if(rn===1)mcq(R2,2,0); else if(rn===2)match(); else if(rn===3)mcq(R4,4,0); else pledge(); }
+
+/* round 3: match */
+function match(){
+ setProg();
+ let sel=null,done=0;const tried={};
+ const right=R3.map((r,i)=>i).sort(()=>Math.random()-.5);
+ $('#main').innerHTML=hdr(3,'ജോടി ചേർക്കുക','Match the Pairs','ഇടതുവശത്തെ ഉപകരണം/രീതി തിരഞ്ഞെടുത്ത് അതിന്റെ ഉപയോഗം ചേർക്കുക.','Tap an item on the left, then tap its purpose on the right.')+
+ `<div class="cols"><div>${R3.map((r,i)=>`<button class="m L" data-i="${i}">${T(r[0],r[1])}</button>`).join('')}</div>
+  <div>${right.map(i=>`<button class="m Rr" data-i="${i}">${T(R3[i][2],R3[i][3])}</button>`).join('')}</div></div><div id="fb"></div>`;
+ document.querySelectorAll('.L').forEach(b=>b.onclick=()=>{if(b.classList.contains('ok'))return;
+  document.querySelectorAll('.L').forEach(x=>x.classList.remove('sel'));b.classList.add('sel');sel=b});
+ document.querySelectorAll('.Rr').forEach(b=>b.onclick=()=>{
+  if(!sel||b.classList.contains('ok'))return;
+  const i=sel.dataset.i;
+  if(i===b.dataset.i){
+   if(!tried[i])score++;max+=tried[i]?0:1;
+   sel.classList.remove('sel');sel.classList.add('ok');b.classList.add('ok');sel=null;done++;setProg();
+   if(done===R3.length)$('#fb').innerHTML=`<div class="fb">${T('എല്ലാ ജോടികളും ശരി! 👏','All pairs matched! 👏')}</div><button class="btn" id="nx">${T('അടുത്ത റൗണ്ട് ▶','Next round ▶')}</button>`,
+    $('#nx').onclick=()=>{round=3;mcq(R4,4,0)};
+  }else{
+   if(!tried[i]){tried[i]=1;max++;setProg()}
+   b.classList.add('shake');setTimeout(()=>b.classList.remove('shake'),400);
+  }
+ });
+}
+
+/* round 5: pledge + certificate */
+function pledge(){
+ round=4;setProg();
+ $('#main').innerHTML=hdr(5,'പ്രതിജ്ഞ','Pledge','കുറഞ്ഞത് 3 പ്രതിജ്ഞകൾ തിരഞ്ഞെടുക്കുക, പേര് എഴുതുക.','Choose at least 3 pledges and write your name.')+
+ R5.map((p,i)=>`<label class="pl"><input type="checkbox" value="${i}"><div>${T(...p)}</div></label>`).join('')+
+ `<input type="text" id="nm" placeholder="നിങ്ങളുടെ പേര് / Your name" maxlength="40">
+  <button class="btn" id="go" disabled>${T('സർട്ടിഫിക്കറ്റ് നേടുക 🏅','Get my certificate 🏅')}</button>`;
+ const chk=()=>{const n=document.querySelectorAll('.pl input:checked').length;
+  document.querySelectorAll('.pl').forEach(l=>l.classList.toggle('on',l.querySelector('input').checked));
+  $('#go').disabled=!(n>=3&&$('#nm').value.trim())};
+ document.querySelectorAll('.pl input').forEach(c=>c.onchange=chk);$('#nm').oninput=chk;
+ $('#go').onclick=()=>{
+  const picked=[...document.querySelectorAll('.pl input:checked')].map(c=>R5[+c.value]);
+  cert($('#nm').value.trim(),picked)};
+}
+function cert(name,picked){
+ round=5;setProg();
+ const pct=max?Math.round(score/max*100):0;
+ const stars=pct>=80?3:pct>=50?2:1;
+ const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+ $('#main').innerHTML=`<div class="cert">
+  <div class="stars">${'⭐'.repeat(stars)}</div>
+  <h3>${T('പങ്കാളിത്ത സർട്ടിഫിക്കറ്റ്','Certificate of Participation')}</h3>
+  <div>${T('അന്താരാഷ്ട്ര ഭിന്നശേഷി ദിനം – 3 ഡിസംബർ','International Day of Persons with Disabilities – 3 December')}</div>
+  <div class="nm">${esc(name)}</div>
+  <div>${T('സ്കോർ','Score')}: <b>${score} / ${max}</b> (${pct}%)</div>
+  <div style="text-align:left;margin:14px auto;max-width:520px">${picked.map(p=>`<div>✔ ${T(...p)}</div>`).join('')}</div>
+  <div><b>${T('ഇ.വി.എച്ച്.എസ്.എസ്. നെടുവത്തൂർ','EVHSS Neduvathoor')}</b></div></div>
+  <div class="center noprint">
+   <button class="btn" onclick="window.print()">🖨️ ${T('പ്രിന്റ് ചെയ്യുക','Print')}</button>
+   <button class="btn alt" onclick="start()">🔁 ${T('വീണ്ടും കളിക്കുക','Play again')}</button></div>`;
+}
+
+document.querySelectorAll('.lang button').forEach(b=>b.onclick=()=>{
+ document.querySelectorAll('.lang button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+ document.body.classList.remove('only-ml','only-en');if(b.dataset.l!=='both')document.body.classList.add(b.dataset.l)});
+start();
+</script>
+</body>
+</html>
